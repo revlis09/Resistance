@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Data files (user data - do not commit)
+quiz_rankings.json
+quiz_questions.json
+notion_links.json
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
